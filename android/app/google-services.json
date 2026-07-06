@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "905905107359",
+    "project_id": "prectical-e418b",
+    "storage_bucket": "prectical-e418b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905905107359:android:e569cfbe2637710f818daa",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9bueQtvJqqah3QqHvFIe3ndcRL00L5n0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905905107359:android:73b44810e3f91bd1818daa",
+        "android_client_info": {
+          "package_name": "com.example.prectical"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9bueQtvJqqah3QqHvFIe3ndcRL00L5n0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
